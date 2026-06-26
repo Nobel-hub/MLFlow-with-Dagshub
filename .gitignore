@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# MLflow local storage
+mlruns/
+mlartifacts/
+
+# Confusion matrix (artifact, logged in MLflow already)
+Confusion-matrix.png
+
+# OS files
+.DS_Store
